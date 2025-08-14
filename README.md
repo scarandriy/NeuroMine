@@ -1,6 +1,6 @@
 # NeuroMine - Biomedical Search Platform
 
-NeuroMine is a modern web application for searching and exploring biomedical compounds and their effects. Built with Next.js, TypeScript, and MongoDB, it provides a powerful interface for researchers and medical professionals to access biomedical data.
+NeuroMine is a modern web application for searching and exploring biomedical  compounds and their effects. Built with Next.js, TypeScript, and MongoDB, it provides a powerful interface for researchers and medical professionals to access biomedical data.
 
 ## Live Demo
 
